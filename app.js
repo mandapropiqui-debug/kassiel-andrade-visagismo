@@ -9,7 +9,7 @@ const onView=(el,cb,th=.35)=>{const io=new IntersectionObserver(es=>{if(es[0].is
 /* ===== WhatsApp =====
    NUM: quando o 3minds mandar o número do Kassiel, colocar aqui (só dígitos, ex. 5586999999999)
    e a mensagem passa a sair escrita. Sem número, o botão copia a mensagem e abre o link da bio. */
-const NUM='';
+const NUM='5586994528997';
 const LINK='https://wa.me/message/ZECMA5I6GGOTN1';
 const toastEl=$('#toast');let tT;
 function toast(m){toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tT);tT=setTimeout(()=>toastEl.classList.remove('on'),3400)}
