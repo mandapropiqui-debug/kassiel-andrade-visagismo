@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kassiel Andrade | Visagista em Teresina-PI | Visagismo e microagulhamento capilar</title>
+<meta name="claude:search" content="Site de um visagista em preto e ouro, com abertura em que uma letra K se desenha em fio dourado e vira janela para a foto. Tem uma lente de vidro que revela linhas de proporção do rosto, um aro que troca corte e barba, um comparador de antes e depois, um mapa do couro cabeludo e uma triagem que monta a mensagem de agendamento.">
+<meta name="description" content="Kassiel Andrade, visagista em Teresina-PI: consultoria de visagismo, corte, barba e posicionamento de imagem, além de regeneração capilar com microagulhamento. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#060606">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Kassiel Andrade | Visagista em Teresina">
+<meta property="og:description" content="Sua imagem fala antes de você. Visagismo e microagulhamento capilar em Teresina-PI.">
+<meta property="og:image" content="https://mandapropiqui-debug.github.io/kassiel-andrade-visagismo/assets/img/dw5g_1.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060606'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Georgia,serif' text-anchor='middle' fill='%23D2AE6B'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"#kassiel","name":"Kassiel Andrade","jobTitle":"Visagista","description":"Visagista em Teresina-PI. Consultoria de visagismo, corte, barba, posicionamento de imagem e regeneração capilar com microagulhamento.","sameAs":["https://www.instagram.com/kaassiel/","https://www.instagram.com/kassartoria/"],"workLocation":{"@type":"Place","name":"Da Vinci","address":{"@type":"PostalAddress","addressLocality":"Teresina","addressRegion":"PI","addressCountry":"BR"}},"knowsAbout":["Visagismo","Posicionamento de imagem","Corte masculino","Barba","Microagulhamento capilar"]},
+{"@type":"HairSalon","name":"Kassiel Andrade · Visagismo e microagulhamento","alternateName":"Kassiel Andrade posicionamento de imagem","founder":{"@id":"#kassiel"},"areaServed":{"@type":"City","name":"Teresina"},"address":{"@type":"PostalAddress","addressLocality":"Teresina","addressRegion":"PI","addressCountry":"BR"},"url":"https://www.instagram.com/kaassiel/","sameAs":["https://www.instagram.com/kaassiel/"],"image":"https://mandapropiqui-debug.github.io/kassiel-andrade-visagismo/assets/img/dw5g_1.webp","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Consultoria de visagismo"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Corte e barba com visagismo"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Microagulhamento capilar (regeneração capilar)"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Capacitação para profissionais"}}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"O que é visagismo?","acceptedAnswer":{"@type":"Answer","text":"É a leitura do rosto, da personalidade e dos objetivos de uma pessoa para construir uma imagem coerente: corte, barba e estilo trabalhando juntos."}},
+{"@type":"Question","name":"Como funciona a consultoria de visagismo do Kassiel?","acceptedAnswer":{"@type":"Answer","text":"É um serviço para aprimorar a aparência e projetar uma imagem alinhada com a personalidade, os objetivos e o estilo de vida de cada pessoa. O agendamento é feito pelo WhatsApp."}},
+{"@type":"Question","name":"O que é o microagulhamento capilar?","acceptedAnswer":{"@type":"Answer","text":"É um procedimento feito com microagulhas no couro cabeludo, em sessões, sempre depois de uma avaliação. O resultado varia de pessoa para pessoa."}},
+{"@type":"Question","name":"Onde o Kassiel atende?","acceptedAnswer":{"@type":"Answer","text":"Em Teresina-PI, na Da Vinci, no bairro Jóquei."}},
+{"@type":"Question","name":"Como agendar?","acceptedAnswer":{"@type":"Answer","text":"Pelo WhatsApp do link desta página. A leitura em quatro toques já monta a mensagem."}}]}
+]}
+</script>
+</head>
+<body class="lock">
+
+<div class="haze" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="fios" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ ABERTURA: o K ============ -->
+<div id="open" aria-label="Abertura">
+  <svg id="osvg" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#8C6A2E"/><stop offset=".45" stop-color="#D2AE6B"/><stop offset=".7" stop-color="#F6E7BD"/><stop offset="1" stop-color="#B8914C"/>
+      </linearGradient>
+      <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#FFF6DC" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <path id="Kp" d="M132.3 0Q133.6 42.5 134.3 97.0Q135.0 151.4 135.0 209.4Q135.0 267.4 135.0 321.1V360Q135.0 412 135.0 468.8Q135.0 525.6 134.3 578.8Q133.6 631.9 132.3 673.8H180.3Q178.9 631.9 178.3 578.8Q177.6 525.6 177.6 468.8Q177.6 412 177.6 360V321.1Q177.6 267.4 177.6 209.4Q177.6 151.4 178.3 97.0Q178.9 42.5 180.3 0ZM44.7 0V12.2L146.2 20.4H166.0L268.2 12.2V0ZM44.7 661.6V673.8H268.2V661.6L166.0 653.4H146.2ZM395.2 0V12.2L493.7 20.4H513.6L598.6 12.2V0ZM385.0 661.6V673.8H589.2V661.6L505.3 653.4H486.5ZM150.7 193.4V232.0H160.2L168.4 242.6L499.8 673.8H522.9ZM491.2 0 286.1 385.2 313.8 416.3 538.6 0Z" transform="scale(1,-1)"/>
+      <clipPath id="kclip"><use href="#Kp"/></clipPath>
+      <mask id="hole" maskUnits="userSpaceOnUse">
+        <rect id="holeBg" x="0" y="0" width="4000" height="4000" fill="#fff"/>
+        <g id="kgHole"><use href="#Kp" fill="#000"/></g>
+      </mask>
+    </defs>
+    <rect id="veil" x="0" y="0" width="4000" height="4000" fill="#060606" mask="url(#hole)"/>
+    <g id="kg">
+      <g class="guides" fill="none" stroke="url(#gold)" stroke-width="1.2" vector-effect="non-scaling-stroke">
+        <circle class="gd" cx="322" cy="-337" r="430" pathLength="1"/>
+        <circle class="gd" cx="322" cy="-337" r="266" pathLength="1"/>
+        <path class="gd" d="M322 -820V146" pathLength="1"/>
+        <path class="gd" d="M-160 -337H804" pathLength="1"/>
+      </g>
+      <g id="kgold">
+        <use href="#Kp" class="kstroke" fill="none" stroke="url(#gold)" stroke-width="2.2"/>
+        <g clip-path="url(#kclip)">
+          <rect id="kfill" x="20" y="0" width="620" height="700" fill="url(#gold)"/>
+          <rect id="ksheen" x="-300" y="-720" width="160" height="760" fill="url(#sheen)" transform="skewX(-18)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <div class="o-txt">
+    <p class="o-name"><span class="ow"><span>Kassiel</span></span> <span class="ow"><span class="b">Andrade</span></span></p>
+    <p class="o-sub"><span>Visagismo</span><i></i><span>Microagulhamento</span><i></i><span>Teresina</span></p>
+  </div>
+  <p class="o-hint">toque para entrar</p>
+  <button class="o-skip" id="skip" type="button">Entrar direto</button>
+</div>
+
+<!-- ============ TOPO: voltar + menu de vidro ============ -->
+<nav id="menu" aria-label="Atalhos">
+  <div class="m-in">
+    <a href="#topo" class="on" aria-label="Início"><svg viewBox="0 0 24 24"><path d="M7 4v16M7 13l9-9M10 11l7 9"/></svg><b>Início</b></a>
+    <a href="#lente" aria-label="A lente"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><b>Lente</b></a>
+    <a href="#giro" aria-label="O giro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg><b>Giro</b></a>
+    <a href="#capilar" aria-label="Microagulhamento"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="7" ry="8"/><path d="M9 8v3M12 7v3M15 8v3"/></svg><b>Capilar</b></a>
+    <a href="#leitura" aria-label="Agendar"><svg viewBox="0 0 24 24"><path d="M5 6h14M5 12h9M5 18h6"/><circle cx="18" cy="17" r="2.5"/></svg><b>Leitura</b></a>
+    <a href="#casa" aria-label="A casa"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><b>Casa</b></a>
+  </div>
+  <span class="m-bar" id="mbar"></span>
+</nav>
+
+<main id="topo">
+
+<!-- ============ CAPA ============ -->
+<header class="hero" id="capa">
+  <svg class="hero-k" id="heroK" aria-hidden="true" viewBox="20 -700 610 720"></svg>
+  <div class="hero-ph"><img src="assets/img/dw5g_1.webp" alt="Kassiel Andrade, visagista em Teresina, sentado num bar de madeira escura" fetchpriority="high"></div>
+  <div class="hero-in">
+    <p class="who" data-e="rise"><span class="who-k">K</span><span><b>Kassiel Andrade</b><small>Visagista em Teresina, Piauí</small></span></p>
+    <h1 class="t t-hero" data-words>Sua imagem fala <em>antes de você.</em></h1>
+    <p class="lead" data-e="rise">Kassiel Andrade une visagismo, corte, barba e regeneração capilar para a sua imagem dizer o que você quer, antes de você abrir a boca.</p>
+    <div class="cta" data-e="rise">
+      <a class="btn btn-main" data-wa="main" href="#" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2.2-1-1 .8c-1-.5-1.8-1.3-2.3-2.3l.8-1-1-2.2z"/></svg></span><span class="bt"><b>Agendar consultoria</b><small>Resposta no WhatsApp</small></span><i class="wave"></i><i class="wave"></i></a>
+      <a class="btn btn-2" href="#leitura"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span><span class="bt"><b>Fazer a minha leitura</b><small>4 toques</small></span></a>
+    </div>
+    <ul class="chips" data-e="rise"><li>Visagismo</li><li>Corte</li><li>Barba</li><li>Microagulhamento</li><li>@kaassiel</li></ul>
+  </div>
+  <p class="scroll-cue" aria-hidden="true"><i></i></p>
+</header>
+
+<div class="mq" aria-hidden="true"><div class="mq-in" id="mq"></div></div>
+
+<!-- ============ A LENTE ============ -->
+<section class="sec" id="lente" aria-labelledby="t-lente">
+  <div class="wrap two">
+    <div class="sh">
+      <p class="eyebrow" data-e="rise">A lente</p>
+      <h2 class="t" id="t-lente" data-words>Antes de ser estética, <em>a imagem é linguagem.</em></h2>
+      <p class="lead" data-e="rise">Passe a lente sobre o retrato. Por baixo da foto está o que o visagista lê: proporção, eixo, terços e a linha da mandíbula.</p>
+      <ul class="lens-legend" data-e="rise"><li><b>Eixo</b> simetria do rosto</li><li><b>Terços</b> testa, nariz e queixo</li><li><b>Mandíbula</b> onde a barba desenha</li></ul>
+    </div>
+    <div class="lens-col" data-e="scale"><figure class="lens-box">
+      <canvas id="lensCv" aria-label="Retrato de Kassiel Andrade com uma lente que revela as linhas de leitura do rosto" role="img"></canvas>
+      <img class="lens-fallback" src="assets/img/dqaw_2.webp" alt="Retrato em preto e branco de Kassiel Andrade">
+    </figure>
+    <p class="lens-tip"><svg viewBox="0 0 24 24"><path d="M8 12h8M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>arraste a lente sobre o rosto</p></div>
+  </div>
+</section>
+
+<!-- ============ O GIRO ============ -->
+<section class="sec sec-2" id="giro" aria-labelledby="t-giro">
+  <div class="wrap">
+    <div class="sh center">
+      <p class="eyebrow" data-e="rise">O giro</p>
+      <h2 class="t" id="t-giro" data-words>Um giro, e <em>tudo muda junto.</em></h2>
+      <p class="lead" data-e="rise">Corte, barba e mensagem não se escolhem separados. Gire o aro e veja.</p>
+    </div>
+    <div class="giro" data-e="scale">
+      <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Escolha a mensagem" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" aria-valuetext="Autoridade">
+        <svg class="dial-ring" viewBox="0 0 400 400" aria-hidden="true"><g id="ticks"></g><circle cx="200" cy="200" r="188" class="dr1"/><circle cx="200" cy="200" r="160" class="dr2"/><g id="knob"><circle cx="200" cy="14" r="9"/></g></svg>
+        <svg class="face" id="giroFace" viewBox="0 0 300 340" aria-hidden="true"></svg>
+        <span class="dl dl0" data-i="0">Autoridade</span><span class="dl dl1" data-i="1">Leveza</span><span class="dl dl2" data-i="2">Presença</span><span class="dl dl3" data-i="3">Criativo</span>
+      </div>
+      <div class="giro-out" aria-live="polite">
+        <p class="g-word" id="gWord">Autoridade</p>
+        <p class="g-msg" id="gMsg"></p>
+        <dl class="g-spec"><div><dt>Corte</dt><dd id="gCut"></dd></div><div><dt>Barba</dt><dd id="gBeard"></dd></div></dl>
+        <p class="fine">Exemplo ilustrativo. A leitura de verdade é feita na consultoria, olhando o seu rosto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ O MÉTODO (rolagem) ============ -->
+<section class="metodo" id="metodo" aria-labelledby="t-metodo">
+  <div class="m-stage">
+    <div class="wrap two m-grid">
+      <div class="m-left"><div class="m-photo" id="mPhoto">
+        <div class="m-slices" id="mSlices"></div><div class="m-slices m-after" id="mAfter"></div>
+        <svg class="m-plan" id="mPlan" viewBox="0 0 100 105" preserveAspectRatio="none" aria-hidden="true">
+          <g class="grid"></g>
+          <g class="thirds"><path d="M14 12.7H86" pathLength="1"/><path d="M14 36.6H86" pathLength="1"/><path d="M14 55.3H86" pathLength="1"/><path d="M14 71.3H86" pathLength="1"/><path d="M50 4V100" pathLength="1"/><ellipse cx="50" cy="42" rx="24" ry="31" pathLength="1"/></g>
+        </svg>
+      </div>
+      <div class="m-tags" aria-hidden="true"><span>profissão</span><span>objetivo</span><span>estilo de vida</span><span>personalidade</span></div>
+      </div>
+      <div class="m-txt">
+        <p class="eyebrow">O método</p>
+        <h2 class="t" id="t-metodo">Do rosto <em>à assinatura.</em></h2>
+        <p class="m-sub">Role e acompanhe um atendimento real, da leitura ao resultado.</p>
+        <ol class="m-steps" id="mSteps">
+          <li class="on"><b>Leitura do rosto</b><span>Proporção, eixo e os três terços: testa, nariz e queixo.</span></li>
+          <li><b>Quem é você</b><span>Profissão, objetivos, estilo de vida e personalidade entram na conta.</span></li>
+          <li><b>O plano</b><span>A imagem se desmonta em plano técnico: corte, barba e detalhes.</span></li>
+          <li><b>A assinatura</b><span>O mesmo rosto, agora com corte, barba e estilo dizendo a mesma coisa.</span></li>
+        </ol>
+        <div class="m-prog"><i id="mProg"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANTES E DEPOIS ============ -->
+<section class="sec" id="comparar" aria-labelledby="t-comp">
+  <div class="wrap two rev">
+    <div class="sh">
+      <p class="eyebrow" data-e="rise">Antes e depois</p>
+      <h2 class="t" id="t-comp" data-words>Detalhes constroem <em>autoridade.</em></h2>
+      <p class="lead" data-e="rise">Arraste a lâmina de luz. O mesmo homem, outra mensagem: corte, barba e postura trabalhando juntos.</p>
+    </div>
+    <div class="cmp-col" data-e="scale">
+      <div class="cmp" id="cmp" role="slider" tabindex="0" aria-label="Comparar antes e depois" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <img class="cmp-a" id="cmpA" src="assets/img/c1_antes.webp" alt="Cliente antes do atendimento de visagismo" draggable="false">
+        <div class="cmp-b" id="cmpB"><img id="cmpBi" src="assets/img/c1_depois.webp" alt="O mesmo cliente depois do atendimento de visagismo" draggable="false"></div>
+        <div class="blade" id="blade"><i></i><span><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></div>
+        <span class="cmp-l l1">Antes</span><span class="cmp-l l2">Depois</span>
+      </div>
+      <div class="cases" role="tablist" aria-label="Casos"><button type="button" role="tab" class="on" aria-selected="true" data-c="0">Caso 1 · frente</button><button type="button" role="tab" aria-selected="false" data-c="1">Caso 2 · perfil</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MICROAGULHAMENTO ============ -->
+<section class="sec sec-2" id="capilar" aria-labelledby="t-cap">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eyebrow" data-e="rise">Regeneração capilar</p>
+      <h2 class="t" id="t-cap" data-words>Microagulhamento <em>capilar.</em></h2>
+      <p class="lead" data-e="rise">O microagulhamento capilar é feito com microagulhas no couro cabeludo, em sessões. Antes de qualquer sessão vem a avaliação. Toque numa região para ver como ela entra na conversa.</p>
+    </div>
+    <div class="cap" data-e="rise">
+      <div class="cap-map" id="capMap">
+        <svg class="scalp" id="scalp" viewBox="0 0 300 340" aria-hidden="true">
+          <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V6" stroke="#D2AE6B" stroke-width="1.1"/></pattern></defs>
+          <path class="sc-ear" d="M52 166c-12-4-16 22-4 34M248 166c12-4 16 22 4 34"/>
+          <path class="sc-nose" d="M142 28l8-14 8 14"/>
+          <ellipse class="sc-head" cx="150" cy="178" rx="98" ry="140"/>
+          <g class="zones">
+            <path class="z" data-z="0" d="M78 92C88 70 104 56 118 50L124 96C108 100 92 104 78 92ZM222 92C212 70 196 56 182 50L176 96C192 100 208 104 222 92Z"/>
+            <path class="z" data-z="1" d="M120 48C140 42 160 42 180 48L174 98C158 92 142 92 126 98Z"/>
+            <path class="z" data-z="2" d="M88 110C110 102 190 102 212 110C222 150 222 190 212 216C188 208 112 208 88 216C78 190 78 150 88 110Z"/>
+            <path class="z" data-z="3" d="M102 232C128 222 172 222 198 232C200 262 182 290 150 296C118 290 100 262 102 232Z"/>
+          </g>
+          <text x="150" y="330" text-anchor="middle" class="sc-lbl">vista de cima · frente para o alto</text>
+        </svg>
+        <div class="glass-lens" id="capLens" aria-hidden="true"><div class="gl-in" id="capLensIn"></div></div>
+        <div class="cap-zbtns" role="tablist" aria-label="Regiões">
+          <button type="button" role="tab" data-z="0" aria-selected="true">Entradas</button><button type="button" role="tab" data-z="1" aria-selected="false">Frontal</button><button type="button" role="tab" data-z="2" aria-selected="false">Topo</button><button type="button" role="tab" data-z="3" aria-selected="false">Coroa</button>
+        </div>
+      </div>
+      <div class="cap-panel" aria-live="polite">
+        <p class="cp-k" id="cpK">Região 01</p>
+        <h3 class="cp-t" id="cpT">Entradas</h3>
+        <p class="cp-d" id="cpD"></p>
+        <div class="steps3" id="steps3">
+          <div><i></i><b>Avaliação</b><span>olhar o couro cabeludo e conversar</span></div>
+          <div><i></i><b>Sessões</b><span>microagulhamento no plano combinado</span></div>
+          <div><i></i><b>Acompanhamento</b><span>rever a região a cada etapa</span></div>
+        </div>
+        <p class="fine">Cada caso é avaliado antes. O resultado varia de pessoa para pessoa: aqui não há promessa de prazo, crescimento ou cura.</p>
+        <a class="btn btn-2" data-wa="capilar" href="#" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2.2-1-1 .8c-1-.5-1.8-1.3-2.3-2.3l.8-1-1-2.2z"/></svg></span><span class="bt"><b>Quero uma avaliação</b><small id="cpBtn">Região: Entradas</small></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ A LEITURA (triagem) ============ -->
+<section class="sec" id="leitura" aria-labelledby="t-lei">
+  <div class="wrap">
+    <div class="sh center">
+      <p class="eyebrow" data-e="rise">A leitura</p>
+      <h2 class="t" id="t-lei" data-words>O que a sua imagem <em>precisa dizer?</em></h2>
+      <p class="lead" data-e="rise">Quatro toques. Enquanto você responde, o seu retrato vai sendo desenhado. No fim, a mensagem para o Kassiel já sai pronta.</p>
+    </div>
+    <div class="tri" data-e="scale">
+      <div class="tri-face">
+        <svg class="face draw" id="triFace" viewBox="0 0 300 340" aria-hidden="true"></svg>
+        <p class="tri-word" id="triWord"></p>
+        <p class="tri-city" id="triCity"></p>
+      </div>
+      <div class="tri-q" id="tri">
+        <div class="tri-top"><span id="triN">1 de 4</span><div class="tri-bar"><i id="triBar"></i></div></div>
+        <div class="q on" data-k="faz">
+          <h3>O que você faz?</h3>
+          <div class="ops"><button type="button">Advogado</button><button type="button">Médico</button><button type="button">Empresário</button><button type="button">Criador de conteúdo</button><button type="button">Profissional liberal</button><button type="button" data-other>Outro</button></div>
+          <label class="other"><span>Conte em uma palavra</span><input type="text" maxlength="40" placeholder="Ex.: engenheiro"><button type="button" class="ok">Seguir</button></label>
+        </div>
+        <div class="q" data-k="quer">
+          <h3>O que você quer transmitir?</h3>
+          <div class="ops"><button type="button">Autoridade</button><button type="button">Confiança</button><button type="button">Proximidade</button><button type="button">Elegância</button><button type="button">Criatividade</button></div>
+        </div>
+        <div class="q" data-k="inc">
+          <h3>O que mais incomoda hoje?</h3>
+          <div class="ops"><button type="button">Corte</button><button type="button">Barba</button><button type="button">Queda</button><button type="button">Não sei</button></div>
+        </div>
+        <div class="q" data-k="cid">
+          <h3>Em que cidade você está?</h3>
+          <div class="ops"><button type="button">Teresina</button><button type="button">Timon</button><button type="button" data-other>Outra cidade</button></div>
+          <label class="other"><span>Qual cidade?</span><input type="text" maxlength="40" placeholder="Ex.: Parnaíba"><button type="button" class="ok">Seguir</button></label>
+        </div>
+        <div class="q q-end" data-k="fim">
+          <h3>Sua leitura está pronta.</h3>
+          <pre class="msg" id="triMsg"></pre>
+          <a class="btn btn-main" id="triGo" href="#" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2.2-1-1 .8c-1-.5-1.8-1.3-2.3-2.3l.8-1-1-2.2z"/></svg></span><span class="bt"><b>Enviar no WhatsApp</b><small>Agendar minha consulta de visagismo</small></span><i class="wave"></i><i class="wave"></i></a>
+          <button type="button" class="redo" id="triRedo">Refazer a leitura</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ O VISAGISTA (anel) ============ -->
+<section class="sec sec-2" id="visagista" aria-labelledby="t-vis">
+  <div class="wrap">
+    <div class="sh center">
+      <p class="eyebrow" data-e="rise">O visagista</p>
+      <h2 class="t" id="t-vis" data-words>Imagem é feita <em>de detalhe.</em></h2>
+    </div>
+    <div class="orbit" id="orbit" data-e="scale" aria-label="Retratos de Kassiel Andrade com frases dele">
+      <div class="ring" id="ring"></div>
+    </div>
+    <blockquote class="quote" id="quote" aria-live="polite"><p id="qTxt">“Se sua imagem não comunica, seu corte é só um gasto, não investimento.”</p><cite>Kassiel Andrade</cite></blockquote>
+    <div class="q-dots" id="qDots" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS (conversa) ============ -->
+<section class="sec" id="duvidas" aria-labelledby="t-faq">
+  <div class="wrap narrow">
+    <div class="sh">
+      <p class="eyebrow" data-e="rise">Dúvidas</p>
+      <h2 class="t" id="t-faq" data-words>Pergunte <em>ao visagista.</em></h2>
+    </div>
+    <div class="chat" id="chat">
+      <div class="qs">
+        <button type="button" data-q="0">O que é visagismo?</button>
+        <button type="button" data-q="1">Como funciona a consultoria?</button>
+        <button type="button" data-q="2">O que é o microagulhamento capilar?</button>
+        <button type="button" data-q="3">Onde ele atende?</button>
+        <button type="button" data-q="4">Como agendar?</button>
+      </div>
+      <div class="log" id="log" aria-live="polite"></div>
+      <div class="ans" hidden>
+        <p>É a leitura do rosto, da personalidade e dos objetivos de uma pessoa para construir uma imagem coerente: corte, barba e estilo trabalhando juntos.</p>
+        <p>É um serviço para aprimorar a aparência e projetar uma imagem alinhada com a sua personalidade, os seus objetivos e o seu estilo de vida. O agendamento é pelo WhatsApp.</p>
+        <p>É um procedimento feito com microagulhas no couro cabeludo, em sessões, sempre depois de uma avaliação. O resultado varia de pessoa para pessoa.</p>
+        <p>Em Teresina-PI, na Da Vinci, no bairro Jóquei.</p>
+        <p>Pelo WhatsApp. Se quiser, faça a leitura em quatro toques aqui em cima: a mensagem sai pronta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROFISSIONAIS ============ -->
+<section class="band" id="cursos" aria-labelledby="t-cur">
+  <div class="wrap cur">
+    <div class="cur-txt">
+      <p class="eyebrow" data-e="rise">Para profissionais</p>
+      <h2 class="t" id="t-cur" data-words>Capacitação <em>em alto nível.</em></h2>
+      <p class="lead" data-e="rise">Kassiel também ensina. Em dezembro de 2026, mais uma turma de profissionais passou um dia inteiro com ele, na cadeira e na prática.</p>
+      <blockquote class="cur-q" data-e="rise"><p>“Vocês estão capacitados em alto nível agora.”</p><cite>Kassiel, para a turma</cite></blockquote>
+      <a class="btn btn-main" data-e="rise" data-wa="curso" href="#" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span><span class="bt"><b>Avise-me da próxima turma</b><small>Pelo WhatsApp</small></span><i class="wave"></i><i class="wave"></i></a>
+    </div>
+    <div class="cur-media" data-e="scale">
+      <figure class="cur-a"><img src="assets/img/turma.webp" alt="Kassiel Andrade sentado na cadeira de barbeiro com a turma da capacitação de dezembro de 2026" loading="lazy"></figure>
+      <figure class="cur-b"><video src="assets/vid/aula.mp4" poster="assets/img/aula.webp" muted loop playsinline preload="none" aria-label="Kassiel explicando durante a capacitação"></video></figure>
+      <p class="cur-cap">Turma de dezembro de 2026</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ A CASA E O FECHO ============ -->
+<section class="sec sec-2 fecho" id="casa" aria-labelledby="t-casa">
+  <div class="wrap narrow center">
+    <div class="signet" aria-hidden="true"><div class="sg" id="sg"></div></div>
+    <h2 class="t" id="t-casa" data-words>Kassiel <em>Andrade.</em></h2>
+    <p class="sig-sub" data-e="rise">posicionamento de imagem</p>
+    <div class="links" data-e="rise">
+      <a class="btn btn-main wide" data-wa="main" href="#" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2.2-1-1 .8c-1-.5-1.8-1.3-2.3-2.3l.8-1-1-2.2z"/></svg></span><span class="bt"><b>Agendar pelo WhatsApp</b><small>Consultoria e orçamento</small></span><i class="wave"></i><i class="wave"></i></a>
+      <a class="btn btn-s" href="https://www.instagram.com/kaassiel/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.8"/></svg></span><b>@kaassiel</b></a>
+      <a class="btn btn-s" href="https://www.google.com/maps/search/?api=1&query=Da%20Vinci%20J%C3%B3quei%20Teresina" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><b>Mapa</b></a>
+      <a class="btn btn-s" href="https://www.instagram.com/davincisalao/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span><b>Da Vinci</b></a>
+      <a class="btn btn-s" href="https://www.instagram.com/kassartoria/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M8 4l4 3 4-3 4 3-2 4h-2v9H8v-9H6L4 7z"/></svg></span><b>Kass Sartoria</b></a>
+    </div>
+    <p class="info">Teresina-PI · Da Vinci, Jóquei · agenda pelo WhatsApp</p>
+  </div>
+</section>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/gsap.min.js"></script>
+<script src="assets/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

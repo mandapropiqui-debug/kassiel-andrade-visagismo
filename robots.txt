@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mandapropiqui-debug.github.io/kassiel-andrade-visagismo/sitemap.xml
