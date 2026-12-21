@@ -26,12 +26,15 @@ const MSG={
 let capZone={name:'Entradas'};
 $$('[data-wa]').forEach(a=>waBind(a,MSG[a.dataset.wa]));
 
+/* texto estático equivalente: o conteúdo interativo abaixo já o apresenta, então some para leitores de tela */
+$$('.sr-static').forEach(e=>e.setAttribute('aria-hidden','true'));
+
 /* ===== títulos palavra a palavra ===== */
 $$('[data-words]').forEach(h=>{
   let n=0;const walk=(node,gold)=>{[...node.childNodes].forEach(c=>{
     if(c.nodeType===3){const frag=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){frag.append(' ');return}
       const o=document.createElement('span');o.className='ww';const i=document.createElement('span');i.textContent=w;i.style.setProperty('--wi',n++);if(gold)i.className='g';o.append(i);frag.append(o)});c.replaceWith(frag)}
-    else if(c.nodeType===1)walk(c,gold||c.tagName==='EM')})};
+    else if(c.nodeType===1&&!c.classList.contains('sr'))walk(c,gold||c.tagName==='EM')})};
   walk(h,false);
 });
 function startEnter(){

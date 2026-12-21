@@ -1,2 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://mandapropiqui-debug.github.io/kassiel-andrade-visagismo/</loc><lastmod>2026-12-20</lastmod></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kassielandrade.com.br/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://kassielandrade.com.br/assets/img/dw5g_1.webp</image:loc><image:title>Kassiel Andrade, visagista em Teresina</image:title><image:caption>Kassiel Andrade, visagista em Teresina, sentado num bar de madeira escura</image:caption></image:image>
+    <image:image><image:loc>https://kassielandrade.com.br/assets/img/dqaw_2.webp</image:loc><image:title>Retrato de Kassiel Andrade em preto e branco</image:title></image:image>
+    <image:image><image:loc>https://kassielandrade.com.br/assets/img/turma.webp</image:loc><image:title>Turma da capacitação de dezembro de 2026</image:title><image:caption>Kassiel Andrade sentado na cadeira de barbeiro com a turma da capacitação de dezembro de 2026</image:caption></image:image>
+    <image:image><image:loc>https://kassielandrade.com.br/assets/img/c1_antes.webp</image:loc><image:title>Cliente antes do atendimento de visagismo</image:title></image:image>
+    <image:image><image:loc>https://kassielandrade.com.br/assets/img/c1_depois.webp</image:loc><image:title>Cliente depois do atendimento de visagismo</image:title></image:image>
+  </url>
+</urlset>
